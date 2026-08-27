@@ -1,0 +1,36 @@
+Delivered-To: victim2@example.com
+Received: by 10.20.30.42 with SMTP id def456;
+        Sun, 23 Aug 2026 08:20:10 -0700 (PDT)
+Received: from mail-relay.example.com (mail-relay.example.com [203.0.113.60])
+        by mx.example.com with ESMTPS id stu111
+        for <victim2@example.com>;
+        Sun, 23 Aug 2026 08:20:08 -0700 (PDT)
+Received: from smtp-out.anon-relay.net (smtp-out.anon-relay.net [198.51.100.30])
+        by mail-relay.example.com with SMTP id vwx222;
+        Sun, 23 Aug 2026 08:19:40 -0700 (PDT)
+Received: from localhost (unknown [185.220.101.1])
+        by smtp-out.anon-relay.net with SMTP id yz333;
+        Sun, 23 Aug 2026 08:20:05 -0700 (PDT)
+Authentication-Results: mx.example.com;
+        spf=fail smtp.mailfrom=support@microsoftt-security-alert.com;
+        dkim=fail header.d=microsoftt-security-alert.com;
+        dmarc=fail header.from=microsoft.com
+From: Microsoft Account Team <account-security-noreply@microsoft.com>
+Reply-To: support@microsoftt-security-alert.com
+Return-Path: <bounce@microsoftt-security-alert.com>
+To: victim2@example.com
+Subject: Unusual sign-in activity detected on your account
+Message-ID: <20260823082000.yz333@microsoftt-security-alert.com>
+Date: Sun, 23 Aug 2026 08:20:00 -0700
+Content-Type: text/plain; charset="utf-8"
+
+We detected unusual sign-in activity on your Microsoft account from a
+new device. If this wasn't you, your account may be compromised.
+
+Please verify your identity immediately to secure your account:
+http://microsoftt-security-alert.com/verify?session=8823
+
+If you do not verify within 24 hours, your account access will be
+restricted for your protection.
+
+Microsoft Account Team

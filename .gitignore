@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+data/*.mmdb
+data/tor_exits.txt
+data/chroma/
+data/train.csv
+data/test.csv
+.env

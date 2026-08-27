@@ -1,0 +1,306 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #f4f5f7;
+  color: #1a1a1a;
+}
+
+.page {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 32px 24px 64px;
+}
+
+h1 {
+  font-size: 28px;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  color: #555;
+  margin-top: 0;
+  margin-bottom: 24px;
+}
+
+.error-box {
+  background: #fdecea;
+  border: 1px solid #d9534f;
+  color: #a12622;
+  padding: 12px 16px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+.upload-block {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.upload-block h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.paste-hint {
+  font-size: 13px;
+  color: #666;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.upload-block textarea {
+  font-family: monospace;
+  font-size: 13px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  resize: vertical;
+}
+
+.upload-block button {
+  align-self: flex-start;
+  padding: 10px 20px;
+  font-size: 15px;
+  border: none;
+  border-radius: 6px;
+  background: #2255cc;
+  color: white;
+  cursor: pointer;
+}
+
+.upload-block button:disabled {
+  background: #9aa8c7;
+  cursor: not-allowed;
+}
+
+.divider {
+  text-align: center;
+  color: #999;
+  margin: 12px 0;
+  font-weight: 600;
+}
+
+/* --- Report page --- */
+
+.limited-analysis-banner {
+  background: #fff6e0;
+  border: 2px solid #b8720a;
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin-bottom: 20px;
+}
+
+.limited-analysis-heading {
+  font-size: 17px;
+  font-weight: 800;
+  color: #8a5300;
+  margin-bottom: 6px;
+}
+
+.limited-analysis-banner p {
+  margin: 0 0 8px;
+}
+
+.limited-analysis-banner ul {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 14px;
+  color: #6b4a00;
+}
+
+.verdict-banner {
+  border-radius: 10px;
+  padding: 24px;
+  margin-bottom: 24px;
+  color: white;
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+}
+
+.verdict-banner.risk-high {
+  background: #b3261e;
+}
+
+.verdict-banner.risk-suspicious {
+  background: #b8720a;
+}
+
+.verdict-banner.risk-low {
+  background: #217a3b;
+}
+
+.verdict-score {
+  font-size: 40px;
+  font-weight: 800;
+}
+
+.verdict-text {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.ai-summary-panel {
+  background: #f4f0ff;
+  border-color: #8a5cf6;
+}
+
+.ai-summary-panel h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom-color: #d9ccfb;
+}
+
+.ai-advisory-tag {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  background: #8a5cf6;
+  color: white;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.ai-summary-text {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.ai-intent-line {
+  background: white;
+  border: 1px solid #d9ccfb;
+  border-radius: 6px;
+  padding: 10px 14px;
+  font-size: 15px;
+}
+
+.ai-source-note {
+  font-size: 12px;
+  color: #666;
+  margin-top: 10px;
+  margin-bottom: 0;
+}
+
+.panel {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.panel h2 {
+  margin-top: 0;
+  font-size: 18px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 8px;
+}
+
+.findings-list li {
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+.relay-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.relay-table th,
+.relay-table td {
+  text-align: left;
+  padding: 8px 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.relay-table th {
+  color: #666;
+  font-weight: 600;
+}
+
+.origin-ip {
+  font-family: monospace;
+  font-size: 15px;
+}
+
+.origin-location-line {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.geo-error {
+  color: #a12622;
+}
+
+/* The attribution confidence box is the most important honesty feature
+   in the product — it must never read as small print. */
+.confidence-box {
+  border: 3px solid #2255cc;
+  border-radius: 8px;
+  background: #eef2fd;
+  padding: 20px;
+  margin-top: 16px;
+}
+
+.confidence-box-heading {
+  font-size: 20px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.confidence-box-explanation {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.auth-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 16px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.auth-list li {
+  padding: 8px 16px;
+  border-radius: 6px;
+}
+
+.auth-pass {
+  background: #e2f3e6;
+  color: #217a3b;
+}
+
+.auth-fail {
+  background: #fdecea;
+  color: #a12622;
+}
+
+.auth-neutral {
+  background: #eee;
+  color: #555;
+}
+
+.back-button {
+  padding: 10px 20px;
+  font-size: 15px;
+  border: none;
+  border-radius: 6px;
+  background: #444;
+  color: white;
+  cursor: pointer;
+}
